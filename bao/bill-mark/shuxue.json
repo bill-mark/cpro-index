@@ -7,6 +7,12 @@
     "shoucidengji": "2026-09-21T03:09:45Z"
   },
   "banben": {
+    "0.1.5": {
+      "xiazai": "https://github.com/bill-mark/shuxue/releases/download/0.1.5/shuxue.tar.gz",
+      "yuanshi": "https://github.com/bill-mark/shuxue/releases/download/0.1.5/shuxue.tar.gz",
+      "sha256": "6ea22d0368866894b2f42a9a7466693b4bdf00e4aedf0afc091ae94832a97a80",
+      "fabushijian": "2026-12-10T11:06:51Z"
+    },
     "0.1.4": {
       "xiazai": "https://github.com/bill-mark/shuxue/releases/download/v0.1.4/shuxue.tar.gz",
       "yuanshi": "https://github.com/bill-mark/shuxue/releases/download/v0.1.4/shuxue.tar.gz",
